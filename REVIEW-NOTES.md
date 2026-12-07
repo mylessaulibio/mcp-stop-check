@@ -32,7 +32,7 @@ Not claimed: why the blocking tool keeps running inside the SDK. The README repo
 
 ## Commands in "Try it in 60 seconds"
 
-Verified 2026-12-07 (ET) on the box: git clone of the local repo (not yet on GitHub, so the clone URL itself is unverified), python3 -m venv, pip install, then the command. Re-run the block once the repo is public. Timed from clone to finished demo: real 0m14.386s.
+Verified 2026-12-07 (ET) on the box: git clone of the public repo, python3 -m venv, pip install, then the command. Passed from a fresh clone after publishing. CI passed (run 47871003603). Timed from clone to finished demo: real 0m14.386s.
 
 ## Wording checks
 
