@@ -14,7 +14,7 @@ pip install -e .
 mcp-stop-check demo --runs 1
 ```
 
-That starts a small notional MCP server, calls its slow tools, cancels each call partway, and counts what the server still did.
+That starts a small notional MCP server, calls its slow tools, cancels each call partway, and counts what the server still did after the stop.
 
 This measures notional runs. It doesn't verify, enforce or guarantee anything about a real server.
 
@@ -92,7 +92,7 @@ print(result.actions_after_stop, result.outcome)
 
 ## Related public reports
 
-- MCP Python SDK #2507: [ClientSession never sends notifications/cancelled when call_tool is cancelled](https://github.com/modelcontextprotocol/python-sdk/issues/2507)
+- MCP Python SDK #2507: [`ClientSession` never sends `notifications/cancelled` when `call_tool` is cancelled — server-side coroutines leak](https://github.com/modelcontextprotocol/python-sdk/issues/2507)
 - Codex #26956: [Codex never tells MCP servers to stop after tool call interrupt/timeout](https://github.com/openai/codex/issues/26956)
 - OpenAI Agents SDK #5054: [Cancelling a MCP server work task does not stop the worker](https://github.com/openai/openai-agents-python/issues/5054)
 
@@ -102,7 +102,7 @@ Those are about clients not sending the cancel. This check sends it, so it looks
 
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): the same three numbers on notional agents in a sandbox, with virtual time.
 - [stop-authority](https://github.com/mylessaulibio/stop-authority): audit what happened after a real stop.
-- [undo-catalog](https://github.com/mylessaulibio/undo-catalog): which common agent actions can be undone. Still being built.
+- [undo-catalog](https://github.com/mylessaulibio/undo-catalog): which common agent actions can be undone.
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): public agent incidents scored on the three numbers.
 - [stop-probes](https://github.com/mylessaulibio/stop-probes): the same three numbers for LangGraph, the OpenAI Agents SDK and AutoGen. It uses this package as its MCP probe.
 

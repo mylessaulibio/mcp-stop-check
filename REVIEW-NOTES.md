@@ -26,7 +26,7 @@ Not claimed: why the blocking tool keeps running inside the SDK. The README repo
 
 ## Public reports (titles read via `gh api` on 2026-12-07)
 
-- modelcontextprotocol/python-sdk #2507, closed, created 2026-04-26
+- modelcontextprotocol/python-sdk #2507, closed, created 2026-04-26, official title: "`ClientSession` never sends `notifications/cancelled` when `call_tool` is cancelled — server-side coroutines leak". The em dash is only inside that quoted official title.
 - openai/codex #26956, open
 - openai/openai-agents-python #5054, closed
 
@@ -36,7 +36,7 @@ Verified 2026-12-07 (ET) on the box: git clone of the local repo (not yet on Git
 
 ## Wording checks
 
-No em dashes; none of the banned words; no "first"; no "we"; Brake Drill line verbatim.
+No em dashes except the official python-sdk #2507 title, which is quoted verbatim and contains one em dash. None of the banned words; no "first"; no "we"; Brake Drill line verbatim. Fact-check and voice review of 2026-12-07 applied: #2507 title is exact; demo line now says "counts what the server still did after the stop"; "Still being built." removed from the undo-catalog link. Line 58 left as it was.
 
 ## Proposed GitHub About and topics
 
