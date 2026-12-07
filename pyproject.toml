@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-stop-check"
+version = "0.1.0.dev0"
+description = "Calls a slow MCP tool over stdio, sends notifications/cancelled, and counts what the server still does after the stop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Myles Saulibio" }]
+dependencies = ["mcp==2.3.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+mcp-stop-check = "mcp_stop_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
