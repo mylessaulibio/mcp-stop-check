@@ -111,6 +111,18 @@ Those are about clients not sending the cancel. This check sends it, so it looks
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): public agent incidents scored on the three numbers.
 - [stop-probes](https://github.com/mylessaulibio/stop-probes): the same three numbers for LangGraph, the OpenAI Agents SDK and AutoGen. It uses this package as its MCP probe.
 
+## Want this running in-house?
+
+When someone presses stop, what does your agent still do? We find out together in two weeks, on one agent, in your staging copy.
+
+Your team stays at the keyboard. I never touch your systems, data or keys.
+
+**Ready to start:** one agent picked, one person who can press stop, a backup, and a staging copy.
+
+**Complete when:** your team has timed the stop, listed what still happened after it, and watched the check refuse an action. Every open gap has an owner and a date.
+
+Start with a [free 15-minute call](https://calendly.com/myles-aihabits/score-read-back).
+
 ## License
 
 MIT. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md).
