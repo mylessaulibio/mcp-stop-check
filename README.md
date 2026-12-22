@@ -1,5 +1,7 @@
 # mcp-stop-check
 
+[![tests](https://github.com/mylessaulibio/mcp-stop-check/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/mylessaulibio/mcp-stop-check/actions/workflows/tests.yml)
+
 Cancel a slow MCP tool call and see whether the server's work actually stops.
 
 ## Try it in 60 seconds
@@ -89,6 +91,7 @@ print(result.actions_after_stop, result.outcome)
 - It counts only what the server writes to the heartbeat file. Work that doesn't write a heartbeat is invisible to it.
 - The counting window ends when the server exits after stdin closes, or 5 seconds later, when the check kills it.
 - Protocol version sent: 2025-06-18. Tested with `mcp` 2.3.0 on 2026-12-07.
+- Last tested on Dec 22, 2026: Ubuntu 26.04 Linux with Python 3.10.22 and 3.13.18, macOS 26.7.3 (arm64) with Python 3.10.11 and 3.13.17, and Windows Server 2025 with Python 3.10.11 and 3.13.17. All 9 tests passed on each, with 0 failed and 0 skipped, using `mcp` 2.3.0. These tests are scheduled to run weekly on Mondays. See the [workflow runs](https://github.com/mylessaulibio/mcp-stop-check/actions/workflows/tests.yml).
 
 ## Related public reports
 
