@@ -4,6 +4,8 @@
 
 Cancel a slow MCP tool call and see whether the server's work actually stops.
 
+Tested on Windows, macOS and Linux. [See the test runs](https://github.com/mylessaulibio/mcp-stop-check/actions/workflows/tests.yml).
+
 ## Try it in 60 seconds
 
 You need Python 3.10 or newer and git. No API keys.
